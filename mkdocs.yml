@@ -1,0 +1,28 @@
+# サイト全体の名前
+site_name: self-int
+
+# 使用するテーマの設定
+theme:
+  name: material
+  language: ja # テーマの言語を日本語に
+  palette:
+    # カラースキーム（ライトモードとダークモード）
+    - scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs # ナビゲーションをタブ形式にする
+    - navigation.top # "トップへ戻る"ボタン
+    - content.code.copy # コードブロックにコピーボタンを追加
+
+# Markdown拡張機能（表現力を高める）
+markdown_extensions:
+  - admonition # !!! note "メモ" のような注釈ボックス
+  - pymdownx.superfences # コードブロックのネスト
+  - toc:
+      permalink: true # 見出しにアンカーリンクを追加
